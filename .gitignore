@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Auto-downloaded CLIP text-encoder cache (>300 MB; downloaded automatically on first run)
+weights/
+
+# Saved live webcam snapshots
+capture_*.jpg
+capture_*.png
+
+# Local-only env overrides (default .env is tracked for out-of-the-box setup)
+.env.local
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
